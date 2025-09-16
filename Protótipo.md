@@ -49,7 +49,10 @@ Fluxo que contempla o cadastro de usuários (pessoa física e jurídica), criaç
    ![Inserir Nova Senha](https://github.com/user-attachments/assets/df5fcfd8-2c6f-41f5-9bcb-9d74bca1bed3) 
 
 
-## Fluxo 2
+## 🔹 Fluxo 2: Visão do avaliador  
+**Descrição:**  
+Esse fluxo mostra a visão do do avaliador, e as decisoes que ele vai ter que tomar.
+
 <img width="393" height="852" alt="detalhes" src="https://github.com/user-attachments/assets/873cc23c-f291-416a-9353-9e3f0986ca1f" />
 <img width="393" height="852" alt="ERRO LOGIN" src="https://github.com/user-attachments/assets/6e214480-54f4-4df1-80b3-6c9a8557b3c1" />
 <img width="393" height="852" alt="iPhone 16 - Login" src="https://github.com/user-attachments/assets/2b4ba73c-196c-4341-a82e-fce98c998520" />
