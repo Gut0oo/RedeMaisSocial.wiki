@@ -5,7 +5,7 @@
 
 
 ## Objetivo: 
--***Objetivo:*** O objetivo deste aplicativo é disponibilizar uma rede social que possibilite aos avaliadores de ONGs visualizar o perfil completo dos voluntários, contemplando suas áreas de interesse e habilidades e, a partir disso, recomendar os voluntários mais adequados para ONGs que necessitem de apoio em determinadas atividades.
+- ***Objetivo:*** O objetivo deste aplicativo é disponibilizar uma rede social que possibilite aos avaliadores de ONGs visualizar o perfil completo dos voluntários, contemplando suas áreas de interesse e habilidades e, a partir disso, recomendar os voluntários mais adequados para ONGs que necessitem de apoio em determinadas atividades.
 
 - 
 
