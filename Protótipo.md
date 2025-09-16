@@ -53,13 +53,23 @@ Fluxo que contempla o cadastro de usuários (pessoa física e jurídica), criaç
 **Descrição:**  
 Esse fluxo mostra a visão do do avaliador, e as decisoes que ele vai ter que tomar.
 
+1. **Cadastro avaliador** 
+
+<img width="393" height="852" alt="iPhone 16 - Login" src="https://github.com/user-attachments/assets/2b4ba73c-196c-4341-a82e-fce98c998520" />
+
+2. **Painel de aprovação** 
+
+<img width="393" height="852" alt="OK PARA RECOMENDAÇÃO" src="https://github.com/user-attachments/assets/1f888af1-cbfd-4c62-992f-f9feb9ca6f35" />
+<img width="393" height="852" alt="painel de aprovação" src="https://github.com/user-attachments/assets/fabc5c2e-abc5-4b6b-8eeb-ba37eb2ec921" />
+
+2. **detalhes** 
+
 <img width="393" height="852" alt="detalhes" src="https://github.com/user-attachments/assets/873cc23c-f291-416a-9353-9e3f0986ca1f" />
 <img width="393" height="852" alt="ERRO LOGIN" src="https://github.com/user-attachments/assets/6e214480-54f4-4df1-80b3-6c9a8557b3c1" />
 <img width="393" height="852" alt="iPhone 16 - Login" src="https://github.com/user-attachments/assets/2b4ba73c-196c-4341-a82e-fce98c998520" />
 <img width="393" height="852" alt="justificar rejeição (1)" src="https://github.com/user-attachments/assets/7cf1e04c-9d7e-492e-bb52-26e684ec7a98" />
 <img width="393" height="852" alt="justificar rejeição" src="https://github.com/user-attachments/assets/8569441c-ae8b-400f-9d68-2768e81134ec" />
-<img width="393" height="852" alt="OK PARA RECOMENDAÇÃO" src="https://github.com/user-attachments/assets/1f888af1-cbfd-4c62-992f-f9feb9ca6f35" />
-<img width="393" height="852" alt="painel de aprovação" src="https://github.com/user-attachments/assets/fabc5c2e-abc5-4b6b-8eeb-ba37eb2ec921" />
+
 <img width="393" height="852" alt="recomendação" src="https://github.com/user-attachments/assets/6650661d-cc75-40db-a97c-940bb6d218e6" />
 
 ---
