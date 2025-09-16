@@ -1,7 +1,6 @@
-# Protótipo e Classes Candidatas do Projeto
+# Protótipo
 
-Este Wiki apresenta o **protótipo de telas** para os dois fluxos de uso do sistema e uma **lista de classes candidatas** para cada cenário. O objetivo é documentar a sequência de interações do usuário e orientar a modelagem de classes para o desenvolvimento futuro.
-
+Este Wiki apresenta o **protótipo de telas** para os dois fluxos de uso do sistema.
 ---
 
 ## 🔹 Fluxo 1: Cadastro e Recuperação de Senha  
@@ -14,32 +13,42 @@ Fluxo que contempla o cadastro de usuários (pessoa física e jurídica), criaç
 1. **Cadastro Pessoa Física**  
    ![Cadastro Pessoa Física](https://github.com/user-attachments/assets/f5878614-ee01-450a-83cb-47849b58a823)  
 
-2. **Inserção de Dados (PF / PJ)**  
-   - PF: ![Inserção PF](https://github.com/user-attachments/assets/7a4811cf-874d-442c-b443-c194cddc0132)  
-   - PF (segunda tela): ![Inserção PF](https://github.com/user-attachments/assets/731b8c55-595c-4c5e-97e3-6eb11e54de43)  
-   - PJ: ![Inserção PJ](https://github.com/user-attachments/assets/0c96bc38-4406-4f6a-9d23-2fd84badd0a7)  
+2. **Inserção de Dados (PF / PJ)**
+
+   <div style="display: flex; gap: 10px;">
+     <img src="https://github.com/user-attachments/assets/731b8c55-595c-4c5e-97e3-6eb11e54de43" alt="Inserção PF" style="width: 393px; height: 852px;" />
+     <img src="https://github.com/user-attachments/assets/0c96bc38-4406-4f6a-9d23-2fd84badd0a7" alt="Inserção PJ" style="width: 393px; height: 852px;" />
+   </div>
 
 3. **Inserção de Informações Complementares**  
-   ![Informações Complementares](https://github.com/user-attachments/assets/3bf63ee6-bf05-4cd3-a765-02caf084b2f0)  
+   ![Inserção PF](https://github.com/user-attachments/assets/7a4811cf-874d-442c-b443-c194cddc0132)  
 
 4. **Criar Senha**  
    ![Criar Senha](https://github.com/user-attachments/assets/8fa1a1ff-ae63-410e-a797-956686565df1)  
 
-5. **Termos de Uso**  
-   ![Termos](https://github.com/user-attachments/assets/6b97ccbf-0fe3-46c0-88da-2a92e8187586)  
+5. **Termos de Uso**    
+   <img width="388" height="847" alt="image" src="https://github.com/user-attachments/assets/12ddabb8-b3d4-40f1-a309-c1c134d4384d" />
 
 6. **Link Enviado no Email**  
-   ![Link Enviado](https://github.com/user-attachments/assets/f238e1b5-a375-4b9e-b616-bf38144dcc51)  
+   <img width="389" height="849" alt="image" src="https://github.com/user-attachments/assets/1d26c632-bbcd-483d-adbf-6d287f2288db" />
 
 7. **Cadastro Realizado com Sucesso**  
    ![Cadastro Realizado](https://github.com/user-attachments/assets/0a41b7d4-b2e7-4477-8343-4a416ec002d1)  
 
-8. **Mensagens de Erro (opcionais)**  
-   - Erro Data de Nascimento: ![Erro Data](https://github.com/user-attachments/assets/d625a51f-4593-40a4-8ea5-5f07f8ead78e)  
-   - Erro Login: ![Erro Login](https://github.com/user-attachments/assets/d7fc38ab-471b-4804-9341-57d707fc2cb5)  
-   - Recuperação de Senha (Código Email / Inserir Nova Senha):  
-     ![Código Email](https://github.com/user-attachments/assets/6b2fbdea-121a-4a4d-92f7-ba4d08d9810d)  
-     ![Inserir Nova Senha](https://github.com/user-attachments/assets/df5fcfd8-2c6f-41f5-9bcb-9d74bca1bed3)  
+8. **Mensagens de Erro**  
+     
+   ![Erro Login](https://github.com/user-attachments/assets/d7fc38ab-471b-4804-9341-57d707fc2cb5)  
+   ![Erro Data](https://github.com/user-attachments/assets/d625a51f-4593-40a4-8ea5-5f07f8ead78e)
+   ![Informações Complementares](https://github.com/user-attachments/assets/3bf63ee6-bf05-4cd3-a765-02caf084b2f0) 
+   ![Código Email](https://github.com/user-attachments/assets/6b2fbdea-121a-4a4d-92f7-ba4d08d9810d)     
+   
+9. **Esqueci a Senha**  
+   <img width="392" height="848" alt="image" src="https://github.com/user-attachments/assets/824c99aa-3a6d-4b22-b005-a1c6724ae67c" />
+   ![Link Enviado](https://github.com/user-attachments/assets/f238e1b5-a375-4b9e-b616-bf38144dcc51)
+   <img width="391" height="850" alt="image" src="https://github.com/user-attachments/assets/5a9bafe5-9219-4655-95cf-f7b4d98521f5" />
+   ![Inserir Nova Senha](https://github.com/user-attachments/assets/df5fcfd8-2c6f-41f5-9bcb-9d74bca1bed3) 
+
+
 ## Fluxo 2
 <img width="393" height="852" alt="detalhes" src="https://github.com/user-attachments/assets/873cc23c-f291-416a-9353-9e3f0986ca1f" />
 <img width="393" height="852" alt="ERRO LOGIN" src="https://github.com/user-attachments/assets/6e214480-54f4-4df1-80b3-6c9a8557b3c1" />
