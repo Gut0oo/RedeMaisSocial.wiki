@@ -1,9 +1,11 @@
 
 
+
+
 # Protótipo
 
 ## Fluxo 1
-
+<img width="393" height="852" alt="termos" src="https://github.com/user-attachments/assets/6b97ccbf-0fe3-46c0-88da-2a92e8187586" />
 <img width="393" height="858" alt="iPhone 16 - cadastro realizado com sucesso" src="https://github.com/user-attachments/assets/0a41b7d4-b2e7-4477-8343-4a416ec002d1" />
 <img width="393" height="852" alt="iPhone 16 - CadastroPessoaFisica" src="https://github.com/user-attachments/assets/f5878614-ee01-450a-83cb-47849b58a823" />
 <img width="393" height="852" alt="iPhone 16 - CriarSenha" src="https://github.com/user-attachments/assets/8fa1a1ff-ae63-410e-a797-956686565df1" />
