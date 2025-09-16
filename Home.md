@@ -10,6 +10,5 @@
 ##  Estrutura do Wiki
 
 - Home
-- Prototipo
 - Lista de classes
-
+- Prototipo
