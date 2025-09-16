@@ -62,13 +62,14 @@ Esse fluxo mostra a visão do do avaliador, e as decisoes que ele vai ter que to
 <img width="393" height="852" alt="painel de aprovação" src="https://github.com/user-attachments/assets/fabc5c2e-abc5-4b6b-8eeb-ba37eb2ec921" />
 <img width="393" height="852" alt="recomendação" src="https://github.com/user-attachments/assets/6650661d-cc75-40db-a97c-940bb6d218e6" />
 
+---
 
-## Visão Geral
+## 🔹Visão Geral
 
-🔹Fluxo 1
+### **🔹Fluxo 1**
 
   <img width="1035" height="813" alt="image" src="https://github.com/user-attachments/assets/16a236ea-d37c-4778-8a3c-9ea1d5262fab" />
 
-🔹Fluxo 2
+### **🔹Fluxo 2**
 
   <img width="696" height="614" alt="image" src="https://github.com/user-attachments/assets/e52aa23d-f803-4205-a291-9a30d27c3bc6" />
