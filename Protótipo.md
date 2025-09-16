@@ -1,11 +1,5 @@
 
-<img width="393" height="852" alt="ERRO DATA DE NASCIMENTO" src="https://github.com/user-attachments/assets/d625a51f-4593-40a4-8ea5-5f07f8ead78e" />
-<img width="393" height="852" alt="ERRO LOGIN" src="https://github.com/user-attachments/assets/d7fc38ab-471b-4804-9341-57d707fc2cb5" />
-<img width="393" height="852" alt="iPhone 16 - ERRO EsqueciSenha - CodigoEmail" src="https://github.com/user-attachments/assets/6b2fbdea-121a-4a4d-92f7-ba4d08d9810d" />
-<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - CodigoEmail" src="https://github.com/user-attachments/assets/74148a04-0034-4e1b-bfd1-14dcf0b343b7" />
-<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - EnvioEmail" src="https://github.com/user-attachments/assets/f238e1b5-a375-4b9e-b616-bf38144dcc51" />
-<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - InserirNovaSenha" src="https://github.com/user-attachments/assets/df5fcfd8-2c6f-41f5-9bcb-9d74bca1bed3" />
-<img width="393" height="852" alt="iPhone 16 - InserçãoDeDadosPF" src="https://github.com/user-attachments/assets/3bf63ee6-bf05-4cd3-a765-02caf084b2f0" />
+
 # Protótipo
 
 ## Fluxo 1
@@ -18,3 +12,10 @@
 <img width="393" height="852" alt="iPhone 16 - InserçãoDeDadosPJ" src="https://github.com/user-attachments/assets/0c96bc38-4406-4f6a-9d23-2fd84badd0a7" />
 <img width="393" height="852" alt="iPhone 16 - Login" src="https://github.com/user-attachments/assets/3e220fc8-9cfc-4c81-be13-05b3bb005ed0" />
 <img width="393" height="852" alt="termos" src="https://github.com/user-attachments/assets/8f3fc24a-a067-4cfe-9ade-8234bcc970a1" />
+<img width="393" height="852" alt="ERRO DATA DE NASCIMENTO" src="https://github.com/user-attachments/assets/d625a51f-4593-40a4-8ea5-5f07f8ead78e" />
+<img width="393" height="852" alt="ERRO LOGIN" src="https://github.com/user-attachments/assets/d7fc38ab-471b-4804-9341-57d707fc2cb5" />
+<img width="393" height="852" alt="iPhone 16 - ERRO EsqueciSenha - CodigoEmail" src="https://github.com/user-attachments/assets/6b2fbdea-121a-4a4d-92f7-ba4d08d9810d" />
+<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - CodigoEmail" src="https://github.com/user-attachments/assets/74148a04-0034-4e1b-bfd1-14dcf0b343b7" />
+<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - EnvioEmail" src="https://github.com/user-attachments/assets/f238e1b5-a375-4b9e-b616-bf38144dcc51" />
+<img width="393" height="852" alt="iPhone 16 - EsqueciSenha - InserirNovaSenha" src="https://github.com/user-attachments/assets/df5fcfd8-2c6f-41f5-9bcb-9d74bca1bed3" />
+<img width="393" height="852" alt="iPhone 16 - InserçãoDeDadosPF" src="https://github.com/user-attachments/assets/3bf63ee6-bf05-4cd3-a765-02caf084b2f0" />
