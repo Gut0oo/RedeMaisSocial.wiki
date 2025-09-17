@@ -15,6 +15,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Avaliador**   | Usuário com função especial de validar cadastros de usuários e ONGs. Registra aprovações e rejeições. |
 | **Recomendacao** | Ligada ao Avaliador, registra quando um avaliador recomenda ou aprova um usuário ou ONG. |
 | **Notificacao** | Mensagens enviadas aos usuários após aprovação/rejeição, confirmação de cadastro, etc. |
+| **GerenciadorSenha** | Tem como objetivo gerenciar a troca e validação de senhas dos usuários do sistema. |
 
 
 ---
