@@ -4,10 +4,9 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ---
 
-## Fluxo 1: Cadastro e Recuperação de Senha
 
-**Classes Candidatas**
 # Fluxo 1 – Cadastro e Avaliação
+**Classes Candidatas**
 
 | Classe          | Descrição                                                                 |
 |-----------------|---------------------------------------------------------------------------|
@@ -20,10 +19,8 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ---
 
-## Fluxo 2: Visão do Avaliador e sua decisão 
-
-*# Fluxo 2 – Projetos e Voluntariado
-*Classes Candidatas**
+# Fluxo 2 – Projetos e Voluntariado
+**Classes Candidatas**
 
 | Classe          | Descrição                                                                 |
 |-----------------|---------------------------------------------------------------------------|
