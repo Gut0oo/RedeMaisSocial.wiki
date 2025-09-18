@@ -27,7 +27,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 |-----------------|---------------------------------------------------------------------------|
 | **ProjetoSocial** | Representa os projetos criados pelas ONGs. Contém nome, descrição, área de impacto e status (ativo, pendente, encerrado). |
 | **Voluntario**  | Usuários cadastrados como voluntários em projetos. Possuem informações sobre disponibilidade e habilidades. |
-| **EmpresaParceira** | Empresas que apoiam projetos ou ONGs (patrocínio, doações, parcerias institucionais). |
 | **Doacao**      | Registra doações feitas por usuários ou empresas para ONGs/projetos. Contém valor, tipo (financeira ou material) e data. |
 | **Notificacao** | Mensagens enviadas aos usuários sobre novos projetos, doações recebidas ou oportunidades de voluntariado. |
 
