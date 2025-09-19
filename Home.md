@@ -1,7 +1,7 @@
 # Projeto de Software - Rede Mais Social
 
 ## 🔹Descrição: 
-- ***Descrição:*** Este projeto é um sistema que permite que avaliadores de ONGs observem o perfil dos voluntários, tendo acesso às suas informações pessoais, áreas de interesse e habilidades declaradas. A partir dessa análise, os avaliadores podem avaliar os voluntários em critérios objetivos (como habilidades e area de interesse). Com base nas avaliações e nas habilidades observadas, o sistema possibilita que os avaliadores recomendem os voluntários mais adequados para outras ONGs que estejam buscando apoio em determinadas áreas. 
+- ***Descrição:*** Este projeto é um sistema que permite que avaliadores de ONGs observem o perfil dos voluntários, tendo acesso às suas informações pessoais, áreas de interesse e habilidades declaradas. A partir dessa análise, os avaliadores podem avaliar os voluntários em critérios objetivos (como habilidades e área de interesse). Com base nas avaliações e nas habilidades observadas, o sistema possibilita que os avaliadores recomendem os voluntários mais adequados para outras ONGs que estejam buscando apoio em determinadas áreas. 
 
 
 
@@ -13,3 +13,10 @@
 - Home
 - Lista de classes
 - Prototipo
+
+##  🔹Criadores
+
+** Marcus Ruiz Nishimura Baena      10426044 **
+** Gustavo Melo Silva               10438415 **
+
+
