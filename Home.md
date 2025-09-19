@@ -16,7 +16,7 @@
 
 ##  🔹Criadores
 
-** Marcus Ruiz Nishimura Baena      10426044 **
-** Gustavo Melo Silva               10438415 **
+*** Marcus Ruiz Nishimura Baena      10426044 ***
+*** Gustavo Melo Silva               10438415 ***
 
 
