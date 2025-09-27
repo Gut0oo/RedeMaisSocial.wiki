@@ -5,29 +5,29 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ---
 
 
-# Fluxo 1 – Cadastro e Avaliação
-**Classes Candidatas**
+## Fluxo 1 – Cadastro e Avaliação (área azul do diagrama)
 
-| Classe          | Descrição                                                                 |
-|-----------------|---------------------------------------------------------------------------|
-| **Usuario**     | Representa pessoas que acessam a plataforma. Possui dados como nome, email, senha, CPF/CNPJ, telefone e tipo de usuário. |
-| **ONG**         | Representa organizações cadastradas. Possui dados institucionais, área de atuação, CNPJ, endereço e é responsável por divulgar projetos sociais. |
-| **Avaliador**   | Usuário com função especial de validar cadastros de usuários e ONGs. Registra aprovações e rejeições. |
-| **Recomendacao** | Ligada ao Avaliador, registra quando um avaliador recomenda ou aprova um usuário ou ONG. |
-| **Notificacao** | Mensagens enviadas aos usuários após aprovação/rejeição, confirmação de cadastro, etc. |
-| **GerenciadorSenha** | Tem como objetivo gerenciar a troca e validação de senhas dos usuários do sistema. |
-
+| Classe                 | Descrição                                                                                     |
+|------------------------|------------------------------------------------------------------------------------------------|
+| **Candidato**          | Representa pessoas ou organizações que se candidatam à plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ, e anexos de documentos. |
+| **CandidatoPessoaFisica** | Subclasse de `Candidato` que representa pessoas físicas.                                     |
+| **CandidatoPessoaJuridica** | Subclasse de `Candidato` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
+| **RepresentanteRS**    | Representante da plataforma que avalia os candidatos.                                         |
+| **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
+| **Documento**          | Arquivos anexados a candidatos jurídicos, utilizados para comprovação.                        |
+| **RepresentanteLegal** | Representante de candidatos jurídicos responsável pelos documentos.                           |
 
 ---
 
-# Fluxo 2 – Projetos e Voluntariado
-**Classes Candidatas**
+## Fluxo 2 – Projetos e Voluntariado (área verde do diagrama)
 
-| Classe          | Descrição                                                                 |
-|-----------------|---------------------------------------------------------------------------|
-| **ProjetoSocial** | Representa os projetos criados pelas ONGs. Contém nome, descrição, área de impacto e status (ativo, pendente, encerrado). |
-| **Voluntario**  | Usuários cadastrados como voluntários em projetos. Possuem informações sobre disponibilidade e habilidades. |
+| Classe          | Descrição                                                                                     |
+|-----------------|------------------------------------------------------------------------------------------------|
+| **Usuario**     | Representa pessoas que acessam a plataforma após aprovação. Possui dados como nome, email, senha, CPF/CNPJ, telefone e tipo de usuário. |
+| **Voluntario**  | Subclasse de `Usuario`, representa usuários que participam de projetos sociais com informações de disponibilidade e habilidades. |
+| **ONG**         | Subclasse de `Usuario`, representa organizações que criam e divulgam projetos sociais.        |
+| **ProjetoSocial** | Projetos criados por ONGs, com nome, descrição, área de impacto e status (ativo, pendente, encerrado). |
 | **Doacao**      | Registra doações feitas por usuários ou empresas para ONGs/projetos. Contém valor, tipo (financeira ou material) e data. |
-| **Notificacao** | Mensagens enviadas aos usuários sobre novos projetos, doações recebidas ou oportunidades de voluntariado. |
+| **Notificacao** | Mensagens enviadas aos usuários sobre aprovações, novos projetos, doações recebidas ou oportunidades de voluntariado. |
 
-
+---
