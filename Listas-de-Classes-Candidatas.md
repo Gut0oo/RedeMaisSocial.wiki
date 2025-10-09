@@ -5,20 +5,22 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ---
 
 
-## 🔹Fluxo 1 – Cadastro e Avaliação (área azul do diagrama)
-
+## 🔹Fluxo 1 – Cadastro e Avaliação
 | Classe                 | Descrição                                                                                     |
 |------------------------|------------------------------------------------------------------------------------------------|
 | **Entidade**          | Representa pessoas ou organizações que se candidatam à plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ, e anexos de documentos. |
 | **PessoaFisica** | Subclasse de `Entidade` que representa pessoas físicas. Possui uma Identificação (RG, CPF, Dados da pessoa).|
 | **PessoaJuridica** | Subclasse de `Entidade` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
+| **Representante**      | Subclasse de `PessoaFisica` que constará o representante da Empresa (`PessoaJuridica`).           |
 | **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
-| **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.           |
-| **Documento**          | Arquivos anexados a candidatos jurídicos, utilizados para comprovação.                        |
+| **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.     |
+| **Certidoes**          | Certidões da entidade `PessoaJuridica` que contem seus *Comprovantes Documentais*.           |      
+| **Documentos**          | Arquivos anexados a `Certidoes` utilizados para comprovação.                        |
+| **TermosDeUso**        | Um contrato onde o candidato pode aceitar ou recusar. Caso aceite, continuará para a finalização do seu cadastro |
 
 ---
 
-## 🔹Fluxo 2 – Projetos e Voluntariado (área verde do diagrama)
+## 🔹Fluxo 2 – Projetos e Voluntariado
 
 | Classe          | Descrição                                                                                     |
 |-----------------|------------------------------------------------------------------------------------------------|
