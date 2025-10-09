@@ -5,7 +5,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ---
 
 
-## Fluxo 1 – Cadastro e Avaliação (área azul do diagrama)
+## 🔹Fluxo 1 – Cadastro e Avaliação (área azul do diagrama)
 
 | Classe                 | Descrição                                                                                     |
 |------------------------|------------------------------------------------------------------------------------------------|
@@ -19,7 +19,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ---
 
-## Fluxo 2 – Projetos e Voluntariado (área verde do diagrama)
+## 🔹Fluxo 2 – Projetos e Voluntariado (área verde do diagrama)
 
 | Classe          | Descrição                                                                                     |
 |-----------------|------------------------------------------------------------------------------------------------|
