@@ -9,13 +9,12 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 | Classe                 | Descrição                                                                                     |
 |------------------------|------------------------------------------------------------------------------------------------|
-| **Candidato**          | Representa pessoas ou organizações que se candidatam à plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ, e anexos de documentos. |
-| **CandidatoPessoaFisica** | Subclasse de `Candidato` que representa pessoas físicas.                                     |
-| **CandidatoPessoaJuridica** | Subclasse de `Candidato` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
-| **RepresentanteRS**    | Representante da plataforma que avalia os candidatos.                                         |
+| **Entidade**          | Representa pessoas ou organizações que se candidatam à plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ, e anexos de documentos. |
+| **PessoaFisica** | Subclasse de `Entidade` que representa pessoas físicas. Possui uma Identificação (RG, CPF, Dados da pessoa).|
+| **PessoaJuridica** | Subclasse de `Entidade` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
 | **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
+| **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.           |
 | **Documento**          | Arquivos anexados a candidatos jurídicos, utilizados para comprovação.                        |
-| **RepresentanteLegal** | Representante de candidatos jurídicos responsável pelos documentos.                           |
 
 ---
 
