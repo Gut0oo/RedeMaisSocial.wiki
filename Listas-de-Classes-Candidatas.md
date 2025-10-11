@@ -32,6 +32,5 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Disponibilidade** | Armazena a disponibilidade temporal dos voluntários (dias da semana, horários, períodos) para participação em projetos. |
 | **RelatorioProjeto** | Gera e armazena informações de acompanhamento e métricas dos projetos: número de voluntários inscritos, total de doações recebidas, progresso das atividades, entre outros. |
 | **FeedbackVoluntario** | Registra avaliações ou comentários de ONGs sobre voluntários e de voluntários sobre projetos, contribuindo para o histórico e reputação dentro da plataforma. |
-| **ConviteProjeto** | Representa convites enviados por ONGs a usuários específicos para participação em projetos, podendo conter `dataEnvio`, `mensagem`, `status` (pendente, aceito, recusado). |
 | **MaterialDoacao** | Modela doações materiais (ex.: “cesta básica”, “roupas”, “computador”), contendo atributos como `descricao`, `quantidade`, `condicao`, `statusEntrega`. |
 ---
