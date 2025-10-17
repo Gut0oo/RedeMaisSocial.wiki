@@ -15,7 +15,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
 | **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.     |
 | **Certidoes**          | Certidões da entidade `PessoaJuridica` que contem seus *Comprovantes Documentais*.           |      
-| **Documentos**          | Arquivos anexados a `Certidoes` utilizados para comprovação.                        |
 | **TermosDeUso**        | Um contrato onde o candidato pode aceitar ou recusar. Caso aceite, continuará para a finalização do seu cadastro |
 
 ---
