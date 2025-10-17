@@ -12,6 +12,15 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **PessoaFisica** | Subclasse de `Entidade` que representa pessoas físicas. Possui uma Identificação (RG, CPF, Dados da pessoa).|
 | **PessoaJuridica** | Subclasse de `Entidade` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
 | **Representante**      | Subclasse de `PessoaFisica` que constará o representante da Empresa (`PessoaJuridica`).           |
+| **Candidato** | |
+| **Empresa** | |
+| **Formacao** | |
+| **Pefil** | |
+| **Habilidade** | |
+| **Interesses** | |
+| **Contato** | |
+| **Localizacao** | |
+| **Telefone** | |
 | **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
 | **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.     |
 | **Certidoes**          | Certidões da entidade `PessoaJuridica` que contem seus *Comprovantes Documentais*.           |      
