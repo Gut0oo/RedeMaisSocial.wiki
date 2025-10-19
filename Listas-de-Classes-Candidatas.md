@@ -6,25 +6,23 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 
 ## 🔹Fluxo 1 – Cadastro e Avaliação
-| Classe                 | Descrição                                                                                     |
-|------------------------|------------------------------------------------------------------------------------------------|
-| **Entidade**          | Representa pessoas ou organizações que se candidatam à plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ, e anexos de documentos. |
-| **PessoaFisica** | Subclasse de `Entidade` que representa pessoas físicas. Possui uma Identificação (RG, CPF, Dados da pessoa).|
-| **PessoaJuridica** | Subclasse de `Entidade` que representa pessoas jurídicas. Possui representante legal e documentos anexos. |
-| **Representante**      | Subclasse de `PessoaFisica` que constará o representante da Empresa (`PessoaJuridica`).           |
-| **Candidato** | |
-| **Empresa** | |
-| **Formacao** | |
-| **Pefil** | |
-| **Habilidade** | |
-| **Interesses** | |
-| **Contato** | |
-| **Localizacao** | |
-| **Telefone** | |
-| **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
-| **Identificacao**      | Dados registrado da `PessoaFisica` como CPF, RG, nome.     |
-| **Certidoes**          | Certidões da entidade `PessoaJuridica` que contem seus *Comprovantes Documentais*.           |      
-| **TermosDeUso**        | Um contrato onde o candidato pode aceitar ou recusar. Caso aceite, continuará para a finalização do seu cadastro |
+| **Classe** | **Descrição** |
+|-------------|----------------|
+| **Entidade** | Representa pessoas ou organizações cadastradas na plataforma. Possui dados pessoais ou jurídicos, como nome, CPF/CNPJ e documentos anexos. |
+| **PessoaFisica** | Subclasse de `Entidade` que representa indivíduos. Possui uma `Identificacao` (RG, CPF e outros dados pessoais). |
+| **PessoaJuridica** | Subclasse de `Entidade` que representa empresas ou organizações. Possui um representante legal e documentos anexos. |
+| **Candidato** | Representa uma `PessoaFisica` cadastrada para participar de processos seletivos. Contém informações como `Formacao`, `Perfil`, `Habilidade`, `Interesses` e aceite dos `TermosDeUso`. |
+| **Empresa** | Representa uma `PessoaJuridica` cadastrada na plataforma. Está associada a `Certidoes` e disponibiliza serviços ou vagas. |
+| **Formacao** | Armazena informações educacionais da `PessoaFisica` ou `Candidato`, como curso, instituição, ano de conclusão e status. |
+| **Perfil** | Contém dados gerais do `Candidato`, como informações pessoais, profissionais, área de atuação e objetivos. |
+| **Habilidade** | Representa as competências e aptidões do `Candidato` registradas em seu `Perfil` (ex.: comunicação, programação, liderança). |
+| **Interesses** | Indica as áreas ou cargos de interesse do `Candidato`, vinculados ao seu `Perfil`. |
+| **Contato** | Armazena informações de contato da `Entidade`, como email, telefones e redes sociais. |
+| **Localizacao** | Define o endereço ou posição geográfica da `Entidade`, com atributos como CEP, cidade, país e logradouro. |
+| **Telefone** | Registra números de telefone associados ao `Contato`, incluindo tipo (celular, fixo, comercial) e DDD. |
+| **Identificacao** | Armazena dados de identificação da `PessoaFisica`, como CPF, RG, nome completo, nacionalidade e data de nascimento. |
+| **Certidoes** | Documentos comprobatórios da `PessoaJuridica`, como certidões negativas e comprovantes de regularidade. |
+| **TermosDeUso** | Contrato digital que o `Candidato` deve aceitar ou recusar. Caso aceite, o cadastro é finalizado e validado no sistema. |
 
 ---
 
@@ -32,6 +30,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 | Classe          | Descrição                                                                                     |
 |-----------------|------------------------------------------------------------------------------------------------|
+| **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
 | **ProjetoSocial** | Representa o projeto social criado por uma ONG. Contém informações como `nome`, `descricao`, `areaAtuacao`, `status` (ativo, pendente, encerrado), `dataInicio`, `dataFim`, `orcamentoEstimado`, `metaVoluntarios`, entre outros. |
 |  **ParticipacaoVoluntario** | Ponte entre o voluntário e o projeto, representando a inscrição ou participação. Inclui atributos como `dataInscricao`, `status` (pendente, aprovado, recusado, ativo, concluído), `horasDisponiveis`, `atividadesDesignadas`, etc. |
 | **Doacao** | Registra doações feitas por usuários ou empresas para ONGs ou projetos. Possui atributos como `valor`, `tipo` (financeira ou material), `data`, `destinatario` (projeto ou ONG), e `status` (pendente, confirmado). |
