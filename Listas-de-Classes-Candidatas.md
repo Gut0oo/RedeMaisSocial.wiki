@@ -35,8 +35,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 |  **ParticipacaoVoluntario** | Ponte entre o voluntário e o projeto, representando a inscrição ou participação. Inclui atributos como `dataInscricao`, `status` (pendente, aprovado, recusado, ativo, concluído), `horasDisponiveis`, `atividadesDesignadas`, etc. |
 | **Doacao** | Registra doações feitas por usuários ou empresas para ONGs ou projetos. Possui atributos como `valor`, `tipo` (financeira ou material), `data`, `destinatario` (projeto ou ONG), e `status` (pendente, confirmado). |
 | **Notificacao** | Responsável por enviar mensagens aos usuários sobre eventos do fluxo 2, como novos projetos, vagas de voluntariado, confirmações de doação, convites e feedbacks. |
-| **Habilidade** | Representa habilidades ou competências declaradas por voluntários, como “ensino”, “construção”, “administração”, facilitando a correspondência entre projetos e voluntários. |
-| **Disponibilidade** | Armazena a disponibilidade temporal dos voluntários (dias da semana, horários, períodos) para participação em projetos. |
 | **RelatorioProjeto** | Gera e armazena informações de acompanhamento e métricas dos projetos: número de voluntários inscritos, total de doações recebidas, progresso das atividades, entre outros. |
 | **FeedbackVoluntario** | Registra avaliações ou comentários de ONGs sobre voluntários e de voluntários sobre projetos, contribuindo para o histórico e reputação dentro da plataforma. |
 | **MaterialDoacao** | Modela doações materiais (ex.: “cesta básica”, “roupas”, “computador”), contendo atributos como `descricao`, `quantidade`, `condicao`, `statusEntrega`. |
