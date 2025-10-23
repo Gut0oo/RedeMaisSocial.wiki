@@ -5,7 +5,7 @@
 
 # 🔹Diagrama Fluxo 2 
 
-<img width="708" height="569" alt="image" src="https://github.com/user-attachments/assets/a98ba540-9d42-4eb5-9b32-bc4337c85eb4" />
+<img width="1007" height="719" alt="image" src="https://github.com/user-attachments/assets/d37f8301-972f-4b40-aba6-b7a6d8d68189" />
 
 ***
 
