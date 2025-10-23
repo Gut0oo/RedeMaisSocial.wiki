@@ -28,14 +28,23 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ## 🔹Fluxo 2 – Projetos e Voluntariado
 
-| Classe          | Descrição                                                                                     |
-|-----------------|------------------------------------------------------------------------------------------------|
-| **Aprovacao**          | Registra a aprovação ou rejeição de candidatos realizada por um `RepresentanteRS`.           |
-| **ProjetoSocial** | Representa o projeto social criado por uma ONG. Contém informações como `nome`, `descricao`, `areaAtuacao`, `status` (ativo, pendente, encerrado), `dataInicio`, `dataFim`, `orcamentoEstimado`, `metaVoluntarios`, entre outros. |
-|  **ParticipacaoVoluntario** | Ponte entre o voluntário e o projeto, representando a inscrição ou participação. Inclui atributos como `dataInscricao`, `status` (pendente, aprovado, recusado, ativo, concluído), `horasDisponiveis`, `atividadesDesignadas`, etc. |
-| **Doacao** | Registra doações feitas por usuários ou empresas para ONGs ou projetos. Possui atributos como `valor`, `tipo` (financeira ou material), `data`, `destinatario` (projeto ou ONG), e `status` (pendente, confirmado). |
-| **Notificacao** | Responsável por enviar mensagens aos usuários sobre eventos do fluxo 2, como novos projetos, vagas de voluntariado, confirmações de doação, convites e feedbacks. |
-| **RelatorioProjeto** | Gera e armazena informações de acompanhamento e métricas dos projetos: número de voluntários inscritos, total de doações recebidas, progresso das atividades, entre outros. |
-| **FeedbackVoluntario** | Registra avaliações ou comentários de ONGs sobre voluntários e de voluntários sobre projetos, contribuindo para o histórico e reputação dentro da plataforma. |
-| **MaterialDoacao** | Modela doações materiais (ex.: “cesta básica”, “roupas”, “computador”), contendo atributos como `descricao`, `quantidade`, `condicao`, `statusEntrega`. |
----
+| Classe | Descrição |
+|---------|------------|
+| **ONG** | Representa uma organização cadastrada na plataforma, responsável por criar campanhas, oferecer vagas e gerenciar voluntários. Atributo: `+dados`. |
+| **RepresentanteONG** | Representa oficialmente a ONG dentro da plataforma. Atua na administração das campanhas, vagas e relatórios. Atributo: `+dados`. |
+| **Campanha** | Representa um projeto social promovido por uma ONG. Armazena informações da campanha e gerencia doações e relatórios. Atributo: `+dados`. |
+| **Relatorio** | Armazena informações e resultados das campanhas, servindo como registro de atividades e prestação de contas. Atributo: `+texto`. |
+| **Doacao** | Representa uma doação feita a uma campanha, controlando seu status (pendente, recebida, entregue). Atributo: `+status`. |
+| **MaterialDoacao** | Representa os itens ou recursos doados em uma campanha. Atributos: `+quantidade`, `+itens`. |
+| **Vaga** | Representa uma oportunidade de voluntariado dentro de uma campanha. Atributo: `+dados`. |
+| **Validacao** | Responsável por validar se o voluntario é adequado para o serviço da vaga. Atributo: `+dados`. |
+| **Recomendacao** | Relaciona voluntários com vagas compatíveis, auxiliando na indicação de oportunidades adequadas. |
+| **ValidaçãoVoluntarioONG** | direcionará os candidados adequados para a campanha escolhida pela ONG. |
+| **Voluntario** | Representa o usuário que realiza trabalhos voluntários na plataforma. Armazena dados e está associado a campanhas, notificações e feedbacks. Atributo: `+dados`. |
+| **Afiliacao** | Controla o status do processo (pendente, aprovado, rejeitado). Atributos: `+dados`, `+status`. |
+| **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação dentro do sistema. |
+| **Aprovacao** | Registra o resultado do processo de afiliação, indicando o status e data de envio da decisão. Atributos: `+envio`, `+status`. |
+| **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e voluntário/candidato. Atributo: `+descrição`. |
+| **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas, feedbacks). |
+| **Rejeicao/Aprovacao** | Subclasse de Notificação que informa o resultado de um processo de afiliação. Atributos: `+status`, `+texto`. |
+| **AvisoVagas** | Subclasse de Notificação que informa voluntários sobre novas vagas de voluntariado. Atributo: `+texto`. |
