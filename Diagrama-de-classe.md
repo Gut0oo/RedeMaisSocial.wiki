@@ -9,6 +9,6 @@
 
 ***
 
-# 🔹Diagrama Todos os Fluxos
+# 🔹Diagrama Geral
 
-<img width="1150" height="647" alt="image" src="https://github.com/user-attachments/assets/0a63fc8d-dbcb-4c05-b7cc-edafd226234f" />
+<img width="1513" height="780" alt="image" src="https://github.com/user-attachments/assets/c5ccfcb3-9497-43d3-8176-1f703572d8a0" />
