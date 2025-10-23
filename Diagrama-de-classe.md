@@ -1,5 +1,5 @@
 # 🔹Diagrama Fluxo 1
-<img width="986" height="694" alt="image" src="https://github.com/user-attachments/assets/1b1f201b-4768-4bcc-839d-9dcb4ce322f8" />
+<img width="1117" height="819" alt="image" src="https://github.com/user-attachments/assets/3f3f8ef2-05b3-46cc-ac26-2f98f28d09e4" />
 
 ***
 
