@@ -11,6 +11,8 @@
 ##  🔹Estrutura do Wiki
 
 - Home
+- Diagramas de Classes
+- Diagramas de Sequência
 - Lista de classes
 - Prototipo
 
