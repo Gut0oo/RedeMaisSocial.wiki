@@ -11,4 +11,4 @@
 
 # 🔹Diagrama Geral
 
-<img width="1377" height="702" alt="image" src="https://github.com/user-attachments/assets/5c577bed-bcc9-4c03-ad64-587f839651a8" />
+<img width="1474" height="694" alt="image" src="https://github.com/user-attachments/assets/898fcf33-d82c-482c-86b9-cc229b4a13f5" />
