@@ -41,7 +41,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Voluntario** | Representa o usuário que realiza trabalhos voluntários na plataforma. Armazena dados e está associado a campanhas, notificações e feedbacks. Atributo: `+dados`. |
 | **Afiliacao** | Controla o status do processo (pendente, aprovado, rejeitado). Atributos: `+dados`, `+status`. |
 | **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação dentro do sistema. |
-| **Aprovacao** | Registra o resultado do processo de afiliação, indicando o status e data de envio da decisão. Atributos: `+envio`, `+status`. |
 | **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e voluntário/candidato. Atributo: `+descrição`. |
 | **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas, feedbacks). |
 | **Rejeicao/Aprovacao** | Subclasse de Notificação que informa o resultado de um processo de afiliação. Atributos: `+status`, `+texto`. |
