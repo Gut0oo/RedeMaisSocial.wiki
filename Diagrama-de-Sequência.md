@@ -11,4 +11,4 @@ Nessa página guardará os Diagramas de Sequência de cada fluxo, apresentando o
 
 ## 🔹Diagrama do Fluxo 2
 
-![diagramadesequenciamarcus](https://github.com/user-attachments/assets/8202b6c9-4745-48a9-9b6c-1fcb89c61dfa)
+![diagramadesequenciamarcus2 0](https://github.com/user-attachments/assets/7b3e6a55-d635-4d65-b89f-81fdb6c47c1e)
