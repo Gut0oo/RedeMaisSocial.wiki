@@ -43,4 +43,5 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação e recomendação dentro do sistema. |
 | **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e candidato. Atributo: `+descrição`. |
 | **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas). |
+| **Aprovacao** | Controla a aprovação ou rejeição de Candidatos. |
 | **Doador** | Pessoa jurídica ou pessoa física que faz doações para campanhas. |
