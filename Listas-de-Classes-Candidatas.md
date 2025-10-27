@@ -38,10 +38,9 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **MaterialDoacao** | Representa os itens ou recursos doados em uma campanha. Atributos: `+quantidade`, `+itens`. |
 | **Vaga** | Representa uma oportunidade de voluntariado dentro de uma campanha. Atributo: `+dados`. |
 | **Recomendacao** | Relaciona voluntários com vagas compatíveis, auxiliando na indicação de oportunidades adequadas. |
-| **Voluntario** | Representa o usuário que realiza trabalhos voluntários na plataforma. Armazena dados e está associado a campanhas, notificações e feedbacks. Atributo: `+dados`. |
+| **Candidato** | Representa o usuário que realiza trabalhos voluntários na plataforma. Armazena dados e está associado a campanhas, notificações e feedbacks. Atributo: `+dados`. |
 | **Afiliacao** | Controla o status do processo (pendente, aprovado, rejeitado). Atributos: `+dados`, `+status`. |
-| **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação dentro do sistema. |
-| **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e voluntário/candidato. Atributo: `+descrição`. |
-| **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas, feedbacks). |
-| **Rejeicao/Aprovacao** | Subclasse de Notificação que informa o resultado de um processo de afiliação. Atributos: `+status`, `+texto`. |
-| **AvisoVagas** | Subclasse de Notificação que informa voluntários sobre novas vagas de voluntariado. Atributo: `+texto`. |
+| **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação e recomendação dentro do sistema. |
+| **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e candidato. Atributo: `+descrição`. |
+| **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas). |
+| **Doador** | Pessoa jurídica ou pessoa física que faz doações para campanhas. |
