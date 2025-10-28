@@ -38,7 +38,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **MaterialDoacao** | Representa os itens ou recursos doados em uma campanha. Atributos: `+quantidade`, `+itens`. |
 | **Vaga** | Representa uma oportunidade de voluntariado dentro de uma campanha. Atributo: `+dados`. |
 | **Recomendacao** | Relaciona voluntários com vagas compatíveis, auxiliando na indicação de oportunidades adequadas. |
-| **Candidato** | Representa o usuário que realiza trabalhos voluntários na plataforma. Armazena dados e está associado a campanhas, notificações e feedbacks. Atributo: `+dados`. |
+| **Voluntario** | Candidato após se afiliar ao aplicativo irá virar um voluntario, esse voluntario será recomendado para as vagas das campanhas|
 | **Afiliacao** | Controla o status do processo (pendente, aprovado, rejeitado). Atributos: `+dados`, `+status`. |
 | **RepresentanteAfiliacao** | Pessoa responsável por avaliar e gerenciar solicitações de afiliação e recomendação dentro do sistema. |
 | **Feedback** | Facilita a troca de mensagens e avaliações entre ONG e candidato. Atributo: `+descrição`. |
