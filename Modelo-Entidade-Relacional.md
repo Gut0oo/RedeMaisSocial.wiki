@@ -1,6 +1,6 @@
 # 🔹Mapeamento de Objetos para o Modelo Relacional
 
-<img width="1132" height="831" alt="image" src="https://github.com/user-attachments/assets/6e1d3123-7b3e-4d83-a702-3f8e29dfcd18" />
+<img width="1192" height="839" alt="image" src="https://github.com/user-attachments/assets/0aa827ec-1709-453a-92dc-bd8d66974019" />
 
 # 🔹Script de Contrução do Banco de Dados
 
