@@ -5,7 +5,7 @@ Nessa página guardará os Diagramas de Sequência de cada fluxo, apresentando o
 ---
 
 ## 🔹Diagrama do Fluxo 1
-
+<img width="1461" height="1114" alt="diagramaCPF drawio" src="https://github.com/user-attachments/assets/78813a1e-e8fd-42d4-9428-1ec608d6a37b" />
 
 
 ---
