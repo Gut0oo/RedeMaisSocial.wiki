@@ -13,7 +13,8 @@
 - Home
 - Diagramas de Classes
 - Diagramas de Sequência
-- Lista de classes
+- Lista de Classes Candidatas
+- Modelo Entidade Relacional
 - Prototipo
 
 ##  🔹Criadores
