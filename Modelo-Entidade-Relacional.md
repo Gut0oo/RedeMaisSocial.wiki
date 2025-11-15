@@ -5,6 +5,8 @@
 # 🔹Script de Contrução do Banco de Dados
 
 ```sql
+USE bdredemaissocial;
+SELECT DATABASE();
 CREATE TABLE IF NOT EXISTS `localizacao` (
   `idLocalizacao` INT NOT NULL AUTO_INCREMENT,
   `cep` VARCHAR(8) NOT NULL,
@@ -228,38 +230,41 @@ CREATE TABLE IF NOT EXISTS `doacao` (
   FOREIGN KEY (`doador_id`) REFERENCES `doador`(`idDoador`)
 ) ENGINE=InnoDB;
 
-CREATE TABLE RepresentanteAfiliacao (
-    id_representante_afiliacao SERIAL PRIMARY KEY,
-    nome VARCHAR(150) NOT NULL,
-    email VARCHAR(150),
-    telefone VARCHAR(20),
-    dados JSONB
-);
+CREATE TABLE IF NOT EXISTS `RepresentanteAfiliacao` (
+    `id_representante_afiliacao` INT NOT NULL AUTO_INCREMENT,
+    `nome` VARCHAR(150) NOT NULL,
+    `email` VARCHAR(150),
+    `telefone` VARCHAR(20),
+    `dados` JSON,
+    PRIMARY KEY (`id_representante_afiliacao`)
+) ENGINE=InnoDB;
 
-CREATE TABLE Afiliacao (
-    id_afiliacao SERIAL PRIMARY KEY,
-    id_candidato INT NOT NULL,
-    id_representante_afiliacao INT NOT NULL,
-    data_solicitacao DATE DEFAULT CURRENT_DATE,
-    data_decisao DATE,
-    status ENUM('PENDENTE', 'EM_ANALISE', 'APROVADO', 'REJEITADO', 'RECOMENDADO') DEFAULT 'PENDENTE',
-    motivo TEXT,
-    FOREIGN KEY (id_candidato) REFERENCES Candidato(id_candidato),
-    FOREIGN KEY (id_representante_afiliacao) REFERENCES RepresentanteAfiliacao(id_representante_afiliacao)
-);
+CREATE TABLE IF NOT EXISTS `Afiliacao` (
+    `id_afiliacao` INT NOT NULL AUTO_INCREMENT,
+    `id_candidato` INT NOT NULL,
+    `id_representante_afiliacao` INT NOT NULL,
+    `data_solicitacao` DATE DEFAULT (CURRENT_DATE),
+    `data_decisao` DATE,
+    `status` ENUM('PENDENTE', 'EM_ANALISE', 'APROVADO', 'REJEITADO', 'RECOMENDADO') DEFAULT 'PENDENTE',
+    `motivo` TEXT,
+    PRIMARY KEY (`id_afiliacao`),
+    FOREIGN KEY (`id_candidato`) REFERENCES `candidato`(`idCandidato`),
+    FOREIGN KEY (`id_representante_afiliacao`) REFERENCES `RepresentanteAfiliacao`(`id_representante_afiliacao`)
+) ENGINE=InnoDB;
 
-CREATE TABLE Recomendacao (
-    id_recomendacao SERIAL PRIMARY KEY,
-    id_candidato INT NOT NULL,
-    id_vaga INT NOT NULL,
-    id_afiliacao INT,
-    data_recomendacao DATE DEFAULT CURRENT_DATE,
-    comentario TEXT,
-    status ENUM('AGUARDANDO', 'ACEITA', 'RECUSADA') DEFAULT 'AGUARDANDO',
-    FOREIGN KEY (id_candidato) REFERENCES Candidato(id_candidato),
-    FOREIGN KEY (id_vaga) REFERENCES Vaga(id_vaga),
-    FOREIGN KEY (id_afiliacao) REFERENCES Afiliacao(id_afiliacao)
-);
+CREATE TABLE IF NOT EXISTS `Recomendacao` (
+    `id_recomendacao` INT NOT NULL AUTO_INCREMENT,
+    `id_candidato` INT NOT NULL,
+    `id_vaga` INT NOT NULL,
+    `id_afiliacao` INT,
+    `data_recomendacao` DATE DEFAULT (CURRENT_DATE),
+    `comentario` TEXT,
+    `status` ENUM('AGUARDANDO', 'ACEITA', 'RECUSADA') DEFAULT 'AGUARDANDO',
+    PRIMARY KEY (`id_recomendacao`),
+    FOREIGN KEY (`id_candidato`) REFERENCES `candidato`(`idCandidato`),
+    FOREIGN KEY (`id_vaga`) REFERENCES `vaga`(`idVaga`),
+    FOREIGN KEY (`id_afiliacao`) REFERENCES `Afiliacao`(`id_afiliacao`)
+) ENGINE=InnoDB;
 
 CREATE TABLE IF NOT EXISTS `Aprovacao` (
   `id_aprovacao` INT NOT NULL AUTO_INCREMENT,
@@ -267,9 +272,10 @@ CREATE TABLE IF NOT EXISTS `Aprovacao` (
   `id_representante_afiliacao` INT NOT NULL,
   `id_candidato` INT NOT NULL,
   `status` ENUM('PENDENTE', 'APROVADO', 'REJEITADO') DEFAULT 'PENDENTE',
-  `data` DATE DEFAULT CURRENT_DATE,
+  `data` DATE DEFAULT (CURRENT_DATE),
   PRIMARY KEY (`id_aprovacao`),
   FOREIGN KEY (`id_afiliacao`) REFERENCES `Afiliacao`(`id_afiliacao`),
   FOREIGN KEY (`id_representante_afiliacao`) REFERENCES `RepresentanteAfiliacao`(`id_representante_afiliacao`),
-  FOREIGN KEY (`id_candidato`) REFERENCES `Candidato`(`id_candidato`)
-) ENGINE = InnoDB;
+  FOREIGN KEY (`id_candidato`) REFERENCES `Candidato`(`idCandidato`)
+) ENGINE=InnoDB;
+```
