@@ -1,8 +1,8 @@
-# Protótipo
 
-Este Wiki apresenta o **protótipo de telas** para os dois fluxos de uso do sistema.
+
+🔹Este Wiki apresenta o **protótipo de telas** para os dois fluxos de uso do sistema.
+
 ---
-
 ## 🔹 Fluxo 1: Cadastro e Recuperação de Senha  
 
 **Descrição:**  
