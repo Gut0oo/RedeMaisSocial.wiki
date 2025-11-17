@@ -4,9 +4,9 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ---
 
-
 ## 🔹Fluxo 1 – Cadastro e Avaliação
 
+### 🔹Classes de Entidades:
 | **Classe** | **Descrição** |
 |-------------|----------------|
 | **Afiliacao** | Relaciona o candidato a algum tipo de associação. |
@@ -34,11 +34,23 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Link** | Um `Elemento` que contém uma referência (URL) para um site ou documento externo. |
 | **TermosDeUso** | Contrato digital que o `Candidato` deve aceitar ou recusar. Caso aceite, o cadastro é finalizado e validado no sistema. |
 
+### 🔹Classes de Controle:
+| **Classe** | **Descrição** |
+|-------------|----------------|
+| **Afiliacao** |  |
+| **Entidade** |  |
+
+### 🔹Collections:
+| **Classe** | **Descrição** |
+|-------------|----------------|
+| **Afiliacao** |  |
+| **Entidade** |  |
 
 ---
 
 ## 🔹Fluxo 2 – Projetos e Voluntariado
 
+### 🔹Classes de Entidades:
 | Classe | Descrição |
 |---------|------------|
 | **ONG** | Representa uma organização cadastrada na plataforma, responsável por criar campanhas, oferecer vagas e gerenciar voluntários. Atributo: `+dados`. |
@@ -57,3 +69,15 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Doador** | Pessoa jurídica ou pessoa física que faz doações para campanhas. |
 | **Doacao** | Representa uma doação feita a uma campanha, controlando seu status (pendente, recebida, entregue). Atributo: `+status`. |
 | **MaterialDoacao** | Trata-se a respeito dos materiais que a `Doação` contém e seu status(A Receber, Recebido, Inconsistente) |
+
+### 🔹Classes de Controle:
+| **Classe** | **Descrição** |
+|-------------|----------------|
+| **Afiliacao** |  |
+| **Entidade** |  |
+
+### 🔹Collections:
+| **Classe** | **Descrição** |
+|-------------|----------------|
+| **Afiliacao** |  |
+| **Entidade** |  |
