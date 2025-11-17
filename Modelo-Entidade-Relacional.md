@@ -282,5 +282,5 @@ CREATE TABLE IF NOT EXISTS `Aprovacao` (
 ```
 
 ---
-# 🔹MySQL WorkBench Pronto
+# 🔹MySQL WorkBench
 <img width="1915" height="1025" alt="image" src="https://github.com/user-attachments/assets/411b85f6-a148-480c-81be-71e084cddb3e" />
