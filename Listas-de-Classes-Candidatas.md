@@ -37,14 +37,12 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ### 🔹Classes de Controle:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Afiliacao** |  |
-| **Entidade** |  |
+| **Cadastro** |  |
 
 ### 🔹Collections:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Afiliacao** |  |
-| **Entidade** |  |
+| **Canditatos** |  |
 
 ---
 
