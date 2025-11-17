@@ -12,7 +12,7 @@ Nessa página guardará os Diagramas de Sequência de cada fluxo, apresentando o
 
 ## 🔹Diagrama do Fluxo 2
 
-<img width="1810" height="831" alt="diagramadesequenciamarcus2 0 drawio" src="https://github.com/user-attachments/assets/8fdba683-963b-4e29-83cb-28a34149f561" />
+<img width="1970" height="1434" alt="diagramadesequenciamarcus2 0 drawio" src="https://github.com/user-attachments/assets/b4676829-e8f8-45ba-b428-8e1f5c66b7c8" />
 
 ---
 ### _🔹Link do Video:_ 
