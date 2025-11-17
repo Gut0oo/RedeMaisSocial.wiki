@@ -7,7 +7,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ## 🔹Fluxo 1 – Cadastro e Avaliação
 
-### 🔹Classes de Entidades:
 | **Classe** | **Descrição** |
 |-------------|----------------|
 | **Afiliacao** | Relaciona o candidato a algum tipo de associação. |
@@ -36,12 +35,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **TermosDeUso** | Contrato digital que o `Candidato` deve aceitar ou recusar. Caso aceite, o cadastro é finalizado e validado no sistema. |
 
 
-### 🔹Classes de Controles:
-| **Classe** | **Descrição** |
-|-------------|----------------|
-|  |  |
-|  |  |
-
 ---
 
 ## 🔹Fluxo 2 – Projetos e Voluntariado
@@ -52,7 +45,6 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **RepresentanteONG** | Representa oficialmente a ONG dentro da plataforma. Atua na administração das campanhas, vagas e relatórios. Atributo: `+dados`. |
 | **Campanha** | Representa um projeto social promovido por uma ONG. Armazena informações da campanha e gerencia doações e relatórios. Atributo: `+dados`. |
 | **Relatorio** | Armazena informações e resultados das campanhas, servindo como registro de atividades e prestação de contas. Atributo: `+texto`. |
-| **Doacao** | Representa uma doação feita a uma campanha, controlando seu status (pendente, recebida, entregue). Atributo: `+status`. |
 | **MaterialDoacao** | Representa os itens ou recursos doados em uma campanha. Atributos: `+quantidade`, `+itens`. |
 | **Vaga** | Representa uma oportunidade de voluntariado dentro de uma campanha. Atributo: `+dados`. |
 | **Recomendacao** | Relaciona voluntários com vagas compatíveis, auxiliando na indicação de oportunidades adequadas. |
@@ -63,3 +55,5 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **Notificacao** | Informa os usuários sobre eventos e atualizações (aprovações, rejeições, vagas). |
 | **Aprovacao** | Controla a aprovação ou rejeição de Candidatos. |
 | **Doador** | Pessoa jurídica ou pessoa física que faz doações para campanhas. |
+| **Doacao** | Representa uma doação feita a uma campanha, controlando seu status (pendente, recebida, entregue). Atributo: `+status`. |
+| **MaterialDoacao** | Trata-se a respeito dos materiais que a `Doação` contém e seu status(A Receber, Recebido, Inconsistente) |
