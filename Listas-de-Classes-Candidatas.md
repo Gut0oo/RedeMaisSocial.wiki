@@ -42,7 +42,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ### 🔹Collections:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Canditatos** |  |
+| **Canditatos** | Armazena e gerencia a coleção de todos os objetos Candidato cadastrados no sistema. Permite buscas, filtros e operações de consulta sobre os perfis disponíveis. |
 
 ---
 
@@ -71,11 +71,12 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ### 🔹Classes de Controle:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Afiliacao** |  |
-| **Entidade** |  |
+| **Afiliacao** | Controla o processo de afiliação do Candidato à plataforma como Voluntario. Gerencia aprovação, rejeição, análise documental e comunicação com avaliadores. Também aciona notificações e atualiza o status de cada solicitação. |
+
 
 ### 🔹Collections:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Afiliacao** |  |
-| **Entidade** |  |
+| **Candidato** | Representa uma coleção de todos os usuários que possuem perfis de candidato cadastrados para participação em processos de afiliação, recomendação ou avaliação pelas ONGs. |
+| **Voluntario** | Gerencia todos os voluntários ativos dentro das campanhas, permitindo busca por habilidades, disponibilidade, área de atuação e histórico de participação. |
+| **ONG** | Armazena todas as ONGs cadastradas e facilita operações como consulta, busca, filtros por área de atuação e gestão de campanhas e vagas associadas. |
