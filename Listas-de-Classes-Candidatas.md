@@ -7,7 +7,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 
 ## 🔹Fluxo 1 – Cadastro e Avaliação
 
-### 🔹Classes Entidades:
+### 🔹Classes de Entidades:
 | **Classe** | **Descrição** |
 |-------------|----------------|
 | **Afiliacao** | Relaciona o candidato a algum tipo de associação. |
@@ -36,7 +36,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 | **TermosDeUso** | Contrato digital que o `Candidato` deve aceitar ou recusar. Caso aceite, o cadastro é finalizado e validado no sistema. |
 
 
-### 🔹Classes Controladores:
+### 🔹Classes de Controles:
 | **Classe** | **Descrição** |
 |-------------|----------------|
 |  |  |
