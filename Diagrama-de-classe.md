@@ -5,12 +5,12 @@
 
 # 🔹Diagrama Fluxo 2 
 
-<img width="1324" height="590" alt="image" src="https://github.com/user-attachments/assets/b8a9161f-fa31-4203-ad87-7e44d7868ebc" />
+<img width="1456" height="812" alt="image" src="https://github.com/user-attachments/assets/901f62f7-e459-4136-85a5-95dff80eb23c" />
 
 
 ***
 
 # 🔹Diagrama Geral
 
-<img width="1628" height="778" alt="image" src="https://github.com/user-attachments/assets/be85c2e4-9168-4da7-adc9-606e5040004b" />
+<img width="1475" height="837" alt="image" src="https://github.com/user-attachments/assets/ca955d6d-0b56-4cbe-8054-af0831c16d14" />
 
