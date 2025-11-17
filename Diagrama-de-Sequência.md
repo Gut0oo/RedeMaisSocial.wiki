@@ -15,4 +15,3 @@ Nessa página guardará os Diagramas de Sequência de cada fluxo, apresentando o
 <img width="2380" height="831" alt="diagramadesequenciamarcus4 0 drawio" src="https://github.com/user-attachments/assets/8a6560ca-a696-4a82-9b42-3e2a9a2eebf5" />
 
 ---
-### _🔹Link do Video:_ 
