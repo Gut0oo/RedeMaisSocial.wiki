@@ -37,7 +37,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ### 🔹Classes de Controle:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Afiliacao** |  |
+| **Afiliacao** | Realizar o controle em relação ao cadastro e validação do candidato no Sistema do App |
 
 ### 🔹Collections:
 | **Classe** | **Descrição** |
