@@ -1,1 +1,1 @@
-Explicação video
+Explicação em video
