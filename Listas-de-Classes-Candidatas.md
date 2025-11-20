@@ -37,7 +37,7 @@ Essa pagina contém as **Classes Candidatas** para os dois fluxos do sistema, id
 ### 🔹Classes de Controle:
 | **Classe** | **Descrição** |
 |-------------|----------------|
-| **Cadastro** |  |
+| **Afiliacao** |  |
 
 ### 🔹Collections:
 | **Classe** | **Descrição** |
