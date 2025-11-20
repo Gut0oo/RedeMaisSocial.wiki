@@ -6,4 +6,4 @@ Nessa página conterá os diagramas de classes de projeto criados a partir dos D
 
 ---
 ## 🔹Diagrama Fluxo 2
-<img width="1304" height="816" alt="image" src="https://github.com/user-attachments/assets/c787382f-8924-4373-bfd9-0101f7fff800" />
+<img width="1309" height="831" alt="image" src="https://github.com/user-attachments/assets/13948117-2b44-4c99-b7db-193af2c059f4" />
