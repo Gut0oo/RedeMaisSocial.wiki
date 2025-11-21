@@ -11,8 +11,10 @@
 ##  🔹Estrutura do Wiki
 
 - Home
-- Diagramas de Classes
+- Diagramas de Classes de Domínio
+- Diagramas de Classes de Projeto
 - Diagramas de Sequência
+- Links dos Videos
 - Lista de Classes Candidatas
 - Modelo Entidade Relacional
 - Prototipo
