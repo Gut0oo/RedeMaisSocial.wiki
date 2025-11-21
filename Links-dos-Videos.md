@@ -1,8 +1,6 @@
-Explicação em videos:
-
-## primeira parte:
+## 🔹Primeira Parte:
 
 
 
 
-## segunda parte:
+## 🔹Segunda Parte:
